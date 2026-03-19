@@ -38,13 +38,13 @@ update_dir() {
 log "Updating dotfiles to $DOTFILES_DIR"
 
 for f in \
-  .zshrc .zprofile .profile .bashrc .bash_logout \
-  .gitconfig .gitignore_global .tmux.conf .npmrc \
+  .zshrc .zprofile .bashrc .bash_logout \
+  .gitconfig .gitignore_global .tmux.conf \
   .claude.json .ssh/config .claude/settings.json .codex/config.toml; do
   update_file "$f"
 done
 
-for d in .config/ghostty .config/opencode .config/uv .config/fish .codex/skills; do
+for d in .config/ghostty .codex/skills; do
   update_dir "$d"
 done
 

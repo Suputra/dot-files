@@ -22,8 +22,12 @@ Copies dotfiles from `~` back into this repo, overwriting the checked-in version
 
 - `.zshrc`, `.zprofile`, `.profile`, `.bashrc`, `.bash_logout`
 - `.gitconfig`, `.gitignore_global`
-- `.tmux.conf`, `.npmrc`
+- `.tmux.conf`
 - `.claude.json`, `.claude/settings.json`
 - `.codex/config.toml`, `.codex/skills/`
 - `.ssh/config`
-- `.config/ghostty/`, `.config/opencode/`, `.config/uv/`, `.config/fish/`
+- `.config/ghostty/`
+
+## Tools
+
+`install.sh` also ensures `uv` and `npm` are installed if missing.
